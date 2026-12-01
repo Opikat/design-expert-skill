@@ -1,0 +1,8 @@
+{
+  "name": "design-expert-skill",
+  "version": "3.0.0",
+  "description": "design-expert: a brand-agnostic design skill for Claude Code (process, banned defaults, accessibility floors) with a profile contract for brands.",
+  "license": "MIT",
+  "repository": "github:Opikat/design-expert-skill",
+  "files": ["design-expert/", "README.md", "CHANGELOG.md", "LICENSE"]
+}
