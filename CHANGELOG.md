@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **`package.json`**: the repo installs as a git dependency (`github:Opikat/design-expert-skill#<commit>`), so a project can pin the skill version in its lockfile. Nothing is published to npm.
 - **`SKILL.md`**, Step 4. The banned-starting-point table gains gradient-filled text, an accent stripe or thick accent border on a rounded card, glow halos and radial spotlights, and tech props used as garnish (typing cursor, grid-paper background, repeating stripes, unblurred offset shadow). The timid-type row now also names the opposite failure: a full sentence at display size.
 - **`SKILL.md`**, Step 14. Banned strings add promise verbs (`streamline`, `empower`, `supercharge`, `seamless`, `unlock`, `elevate`, `effortless`), the "X theater" framing and em dashes as the default joint.
 - **`SKILL.md`**, Step 16. The system checklist adds alignment measured by visible edges, text setting (no justified body, no uppercase passages, `text-wrap: balance/pretty`), heading rhythm, edge gutters on a phone, and what layout hides (occlusion, clipping, an image under an opaque wash, repeated text).
