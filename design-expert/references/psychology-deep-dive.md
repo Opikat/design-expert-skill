@@ -74,6 +74,12 @@ figure-ground separates interactive from context, continuity guides the eye
 along alignments. The practical rule: spacing IS meaning. If unrelated items
 sit closer than related ones, the layout is lying.
 
+### Typeface character, without numbers
+Classes carry a register (old-style serif reads traditional, rounded sans
+reads friendly, Didone reads prestige) and that is a fair argument for a
+choice. Percentages like "serifs are 40% more trustworthy" are not: no
+study behind them survives a check, so never cite one.
+
 ---
 
 ## 2. Worked Conflicts
