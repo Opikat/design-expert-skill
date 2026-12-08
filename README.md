@@ -110,6 +110,9 @@ Based on the `web-design-reviewer` skill — the browser-automation inspection l
 **Design System Generator, UX Rules Quick Reference, supporting data**
 Derived from the [UX UI PRO MAX](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) skill by nextlevelbuilder. Includes the search scripts, reasoning rules, and the majority of the CSV databases.
 
+**Typeface classes with ranked font candidates**
+`data/type-classes.csv` is the `typography-styles.csv` table from [design-superpowers](https://github.com/lsdimi/design-superpowers) by [Dimitrios Arapis](https://arapis.de), MIT-licensed; its license is in `data/type-classes.LICENSE`. The availability marks and name-matching rule in Step 9 follow the same project.
+
 **Typography Calculator + font metrics database**
 Built by [Ekaterina Pykhova](https://www.linkedin.com/in/ekaterina-pykhova/) — product designer based in Prague.
 Font metrics (xHeight, capHeight, capWidth) collected via a custom Figma automation script: text placed, converted to outlines, measured, and recorded across 8000+ styles.

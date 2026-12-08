@@ -596,6 +596,21 @@ aesthetic; it never generates it.
   design system pins the type values (Mode B), use the pinned values and
   skip the calculator. It sets line-height and tracking from real font metrics
   (commands under "Typography Calculator").
+- **Typeface:** the direction picks the class (humanist sans, Didone,
+  slab…); [data/type-classes.csv](data/type-classes.csv) turns the class
+  into fonts. Walk its ranked candidates in order; the first one the person
+  has is the working choice. A better candidate they lack is named too,
+  as the ideal with its source and license, next to the working substitute.
+  Exemption: a profile or design system that pins the fonts.
+- **No font is named without its availability mark:** `[installed]` (on this
+  machine), `[figma]` (in the Figma file's fonts) or `[needs-install]`
+  (source + license + the working substitute). Check the machine with
+  `fc-list : family | sort -u` (macOS fallback: `find /System/Library/Fonts
+  /Library/Fonts ~/Library/Fonts -type f`); check Figma with
+  `figma.listAvailableFontsAsync()`. Match names by whole words after
+  dropping weight and style words, and once more with spaces removed:
+  "SF Pro" matches "SF Pro Text" and `SFProText`, "Inter" never matches
+  "SignPainter". No way to check → say so; never claim a font is there.
 - **Color:** 60-30-10 distribution, max 3 hues + neutrals, no pure #000/#FFF,
   consistent gray temperature, AA contrast minimum. The direction decides WHICH
   hues; the system decides how they're distributed.

@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- **`SKILL.md`**, Step 9. Typeface choice goes class first: `data/type-classes.csv` (14 classes, ranked candidates with source and license, from design-superpowers, MIT) resolves a class to the first font the person has. Every named font carries `[installed]`, `[figma]` or `[needs-install]`, checked with `fc-list` or the Figma font list, matched by whole words.
+- **`references/psychology-deep-dive.md`** §1. Typeface character is a fair argument; trust percentages for serifs and the like are never cited.
+
 - **`package.json`**: the repo installs as a git dependency (`github:Opikat/design-expert-skill#<commit>`), so a project can pin the skill version in its lockfile. Nothing is published to npm.
 - **`SKILL.md`**, Step 4. The banned-starting-point table gains gradient-filled text, an accent stripe or thick accent border on a rounded card, glow halos and radial spotlights, and tech props used as garnish (typing cursor, grid-paper background, repeating stripes, unblurred offset shadow). The timid-type row now also names the opposite failure: a full sentence at display size.
 - **`SKILL.md`**, Step 14. Banned strings add promise verbs (`streamline`, `empower`, `supercharge`, `seamless`, `unlock`, `elevate`, `effortless`), the "X theater" framing and em dashes as the default joint.
